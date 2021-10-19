@@ -9,6 +9,8 @@
 ```
 /* Upgle Repository */
 📁 .github           // github 템플릿 폴더
+📁 .husky            // git hook 폴더
+📁 public            // React 앱의 기본 파일
 📁 src               // 소스코드 위치
   📁 configs         // 환경변수 및 설정 파일 관리
   📁 components      // 재사용 가능한 컴포넌트들이 도메인 별로 분류됨. 웹의 뷰를 담당하며 사용자와의 상호작용 부분을 담당함.  
@@ -29,7 +31,10 @@
 📄 .prettierrc       // ┷ ESLint 및 Prettier 셋팅
 📄 .gitignore
 📄 README.md
-📄 package-lock.json // ┐ 
+📄 CONTRIBUTING.md
+📄 CODE_OF_CONDUCT.md
+📄 LICENSE
+📄 yarn.lock         // ┐ 
 📄 package.json      // ┷ 의존성 관리
 ```
 
