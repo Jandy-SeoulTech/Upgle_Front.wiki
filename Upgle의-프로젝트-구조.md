@@ -12,7 +12,6 @@
 📁 .husky            // git hook 폴더
 📁 public            // React 앱의 기본 파일
 📁 src               // 소스코드 위치
-  📁 configs         // 환경변수 및 설정 파일 관리
   📁 components      // 재사용 가능한 컴포넌트들이 도메인 별로 분류됨. 웹의 뷰를 담당하며 사용자와의 상호작용 부분을 담당함.  
   📁 containers      // components와 1대1 대응하며 뷰를 랜더링하기 위한 데이터를 스토어에서 가져와 전달하고 데이터를 변경하는 등의 핸들러 함수를 전달함. 
   📁 middlewares     // react-router에 적용할 미들웨어가 있음. 로그인 체크, 채널 가입 체크 등의 미들웨어가 있음.
